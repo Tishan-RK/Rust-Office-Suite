@@ -15,11 +15,11 @@ Rust Office Suite is a native Windows productivity suite with document editing, 
 
 > **Current version: v0.34.0.** This is an active development project. Features are in varying stages of implementation and compatibility testing; it is not yet a production-certified replacement for other office suites.
 
-<img src="assets/image(20261231-151401).webp" alt="Rust Office Suite home screen with template gallery and four applications" width="100%" />
+<img src="assets/Screenshot%202027-01-01%20021350.png" alt="Rust Office Suite home screen with template gallery and four applications" width="100%" />
 
 ## Applications
 
-<img src="assets/image(20261231-151511).webp" alt="Documents, Presentations, Spreadsheets and PDF application shortcuts" width="100%" />
+<img src="assets/Screenshot%202027-01-01%20021501.png" alt="Documents, Presentations, Spreadsheets and PDF application shortcuts" width="100%" />
 
 <table>
   <tr>
@@ -56,12 +56,12 @@ Rust Office Suite is a native Windows productivity suite with document editing, 
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/image(20261231-151443).webp" alt="Documents editing workspace" width="100%" /><br /><strong>Documents</strong></td>
-    <td width="50%"><img src="assets/image(20261231-151432).webp" alt="Presentations slide editor" width="100%" /><br /><strong>Presentations</strong></td>
+    <td width="50%"><img src="assets/Screenshot%202027-01-01%20021432.png" alt="Documents editing workspace" width="100%" /><br /><strong>Documents</strong></td>
+    <td width="50%"><img src="assets/Screenshot%202027-01-01%20021422.png" alt="Presentations slide editor" width="100%" /><br /><strong>Presentations</strong></td>
   </tr>
   <tr>
-    <td><img src="assets/image(20261231-151451).webp" alt="Spreadsheets worksheet editor" width="100%" /><br /><strong>Spreadsheets</strong></td>
-    <td><img src="assets/image(20261231-151500).webp" alt="PDF editing workspace" width="100%" /><br /><strong>PDF</strong></td>
+    <td><img src="assets/Screenshot%202027-01-01%20021441.png" alt="Spreadsheets worksheet editor" width="100%" /><br /><strong>Spreadsheets</strong></td>
+    <td><img src="assets/Screenshot%202027-01-01%20021449.png" alt="PDF editing workspace" width="100%" /><br /><strong>PDF</strong></td>
   </tr>
 </table>
 
