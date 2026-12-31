@@ -1,17 +1,133 @@
-# Rust Office Suite v0.34.0
+<div align="center">
+  <img src="assets/ologo.webp" alt="Rust Office Suite logo" width="112" />
+  <h1>Rust Office Suite</h1>
+  <p><strong>One workspace. Four powerful applications. Built with Rust.</strong></p>
+  <p>
+    <img alt="Version 0.34.0" src="https://img.shields.io/badge/version-v0.34.0-2563eb?style=flat-square" />
+    <img alt="Rust" src="https://img.shields.io/badge/built%20with-Rust-111827?style=flat-square&logo=rust" />
+    <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-0078d4?style=flat-square&logo=windows" />
+    <img alt="Development status" src="https://img.shields.io/badge/status-in%20development-orange?style=flat-square" />
+  </p>
+  <p><a href="#applications">Applications</a> · <a href="#screenshots">Screenshots</a> · <a href="#getting-started">Getting started</a> · <a href="#compatibility--limitations">Compatibility</a></p>
+</div>
 
-Run RustOfficeSuite-Setup-v0.34.0.exe to install, or Portable\RustOfficeSuite.exe to use it without installation. Then choose Documents, Presentations, Spreadsheets or PDF, or open a file.
+Rust Office Suite is a native Windows productivity suite with document editing, presentations, spreadsheets and PDF tools in a single tabbed workspace. Its goal is a cohesive, practical desktop experience with local file editing, familiar controls, light and dark appearance, and support for widely used office formats.
 
+> **Current version: v0.34.0.** This is an active development project. Features are in varying stages of implementation and compatibility testing; it is not yet a production-certified replacement for other office suites.
 
+<img src="assets/image(20261231-151401).webp" alt="Rust Office Suite home screen with template gallery and four applications" width="100%" />
 
+## Applications
 
-## What is new in v0.34.0 - PDF editor, pivot tables, sound and video, installation
-- PDF is the fourth program. Change existing text in place (the paragraph flows again in its own font), add text, move, replace or delete pictures and drawings, find and replace, spelling. Comments, highlights, drawing, stamps. Turn, move, delete, extract, split, join, crop and number pages. Fill in forms and make new ones. Passwords, limits, real blacking out, removing private details. Save as PDF, Word, text or pictures.
-- Signing: draw, type or load your signature and place it, or sign with a certificate. Check signatures shows whether a file was changed since. Changes to a signed file are added behind the signed version.
-- Presentations: put sound and video on slides, play them in the show, start by themselves or on a click, repeat, volume, cut the start and end.
-- Spreadsheets: make and change real Excel pivot tables: fields for rows, columns, values and filters, subtotals, totals, groups, layouts, styles, refresh, show the rows behind a number.
-- Every program has its own logo, on the start screen, tabs, files and shortcuts.
-- RustOfficeSuite-Setup installs the suite with a proper setup window, for the current user only, without administrator rights. It can be removed in the settings of Windows. The folder Portable holds the program without installation.
-- Limits: PDF text that runs from top to bottom cannot be changed; words too long for a very narrow box are broken; scripts in PDF buttons are not run; PDF files packed with Brotli are not opened. Pivot tables with calculated fields, groups made by hand, slicers or outside data are kept but not changed. Online videos are kept, not played. Turned or cropped videos play upright and whole.
-- Not included: running macros; .xls and .ppt; .doc without Word; cloud.
-- Checked with Microsoft's Open XML SDK and the PDF component of Windows. Not yet opened in Word, PowerPoint, Excel, WPS or Acrobat, and not yet printed on paper. The setup was tested in a separate folder, not yet as a full installation.
+<img src="assets/image(20261231-151511).webp" alt="Documents, Presentations, Spreadsheets and PDF application shortcuts" width="100%" />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/dlogo.webp" alt="Documents logo" width="52" />
+      <h3>Documents</h3>
+      <p>Write and format rich documents with a paginated editing workspace.</p>
+      <ul><li>DOCX editing and source-preserving workflows</li><li>Styles, paragraphs, lists, rulers and page layouts</li><li>Tables, charts, shapes, images and text boxes</li><li>Headers, footers, references and tracked changes</li></ul>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/plogo.webp" alt="Presentations logo" width="52" />
+      <h3>Presentations</h3>
+      <p>Create slide decks and present them from the same workspace.</p>
+      <ul><li>PPTX editing, layouts, themes and slide templates</li><li>Editable shapes, images, text and charts</li><li>Transitions, animations and presenter view</li><li>Embedded audio and video playback controls</li></ul>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="assets/slogo.webp" alt="Spreadsheets logo" width="52" />
+      <h3>Spreadsheets</h3>
+      <p>Work with tabular data, calculations and visual analysis.</p>
+      <ul><li>XLSX workbooks and CSV/TSV support</li><li>451 documented spreadsheet functions and formula tools</li><li>Tables, conditional formatting, sorting and filters</li><li>Charts, summaries and editable pivot tables</li></ul>
+    </td>
+    <td valign="top">
+      <img src="assets/pelogo.webp" alt="PDF logo" width="52" />
+      <h3>PDF</h3>
+      <p>Read, edit, annotate and organise PDF documents.</p>
+      <ul><li>Text editing, images, drawing and annotations</li><li>Page extraction, rotation, merging and cropping</li><li>Forms, password controls and redaction tools</li><li>Drawn, typed, imported and certificate-based signing</li></ul>
+    </td>
+  </tr>
+</table>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/image(20261231-151443).webp" alt="Documents editing workspace" width="100%" /><br /><strong>Documents</strong></td>
+    <td width="50%"><img src="assets/image(20261231-151432).webp" alt="Presentations slide editor" width="100%" /><br /><strong>Presentations</strong></td>
+  </tr>
+  <tr>
+    <td><img src="assets/image(20261231-151451).webp" alt="Spreadsheets worksheet editor" width="100%" /><br /><strong>Spreadsheets</strong></td>
+    <td><img src="assets/image(20261231-151500).webp" alt="PDF editing workspace" width="100%" /><br /><strong>PDF</strong></td>
+  </tr>
+</table>
+
+## What's new in v0.34.0
+
+- Introduced the fourth application: a PDF editor with page editing, forms, comments, protection, redaction and digital signatures. Signature checking reports whether a file has changed since signing; subsequent changes are appended to the signed version.
+- Added editable spreadsheet pivot tables with fields, filters, groups, totals, refresh and drill-down.
+- Added embedded slide audio and video, including automatic or click-to-play playback, loop, volume and trimming.
+- Introduced individual application logos throughout the workspace and Windows shortcuts.
+- Prepared a per-user Windows installer and a portable distribution. The installer does not require administrator rights.
+
+## Getting started
+
+### Build from source
+
+Requirements: Windows, a current Rust MSVC toolchain supporting Rust edition 2024, and the Visual Studio C++ build tools.
+
+```powershell
+git clone https://github.com/Tishan-RK/Rust-Office-Suite.git
+cd Rust-Office-Suite
+cargo build --release --locked
+```
+
+Run the release executable from `target\release\rust-office-suite.exe`, or build and launch with `cargo run --release --locked`.
+
+Run the project tests with:
+
+```powershell
+cargo test --locked
+```
+
+### Installer and portable build
+
+When published, release packages will be available on the [Releases page](https://github.com/Tishan-RK/Rust-Office-Suite/releases). The v0.34.0 distribution is designed for per-user installation using `RustOfficeSuite-Setup-v0.34.0.exe`, or direct launching from `Portable\RustOfficeSuite.exe`. The repository itself contains source code and required assets, not installer binaries.
+
+## Compatibility & limitations
+
+| Area | Current scope |
+| --- | --- |
+| Documents | DOCX support is under active development; legacy DOC conversion requires Word where supported. |
+| Presentations | PPTX support; embedded media playback is supported, but online videos are preserved rather than played and rotated or cropped videos play upright and whole. |
+| Spreadsheets | XLSX, CSV and TSV workflows; calculated pivot fields, custom manual groups, slicers and external sources may be preserved without editing. |
+| PDF | Vertical text editing and Brotli-compressed PDFs are not supported; PDF button scripts are not run, and very long words in narrow boxes may wrap. |
+| Not included | Macro execution, legacy XLS/PPT editing and cloud collaboration. |
+
+**Testing status:** v0.34.0 has been checked with Microsoft's Open XML SDK and the Windows PDF component. External round-trip and visual compatibility testing for this version in Word, PowerPoint, Excel, WPS and Acrobat, a full installer installation, and physical printing are not yet completed. Keep backups of important files and verify exported or edited documents before relying on them.
+
+## Project structure
+
+```text
+Rust-Office-Suite/
+├── assets/      Application logos, icons and bundled font
+├── src/         Suite, editors and document-format implementation
+├── build.rs     Build configuration
+├── Cargo.toml   Rust package and dependencies
+└── Cargo.lock   Locked dependencies
+```
+
+## Feedback
+
+Found a bug or have a suggestion? Open an [issue](https://github.com/Tishan-RK/Rust-Office-Suite/issues) with the version, Windows version, reproduction steps and a sample file if it is safe to share.
+
+## Licensing
+
+No application-level open-source licence has been assigned at this time. The bundled Inter font retains its accompanying [SIL Open Font License](assets/Inter-OFL.txt); third-party dependencies retain their respective licences.
+
+---
+
+<div align="center"><sub>Designed and developed by Tishan RK · Built with Rust</sub></div>
