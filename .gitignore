@@ -1,0 +1,12 @@
+/target/
+/dist/
+*.exe
+*.pdb
+*.log
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
+*.pem

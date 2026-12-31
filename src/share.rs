@@ -1,0 +1,10 @@
+use std::io;
+use base64::{Engine as _,engine::general_purpose::STANDARD};
+pub fn draft(attachment:&[u8],encrypted:bool,kind:u8)->io::Result<Vec<u8>>{
+ if attachment.len()>25*1024*1024{return Err(io::Error::other("Attachment exceeds 25 MB; use another sharing method."));}
+ let mut n=[0u8;16];getrandom::fill(&mut n).map_err(|_|io::Error::other("Random source unavailable"))?;let boundary=format!("rustoffice-{}",n.iter().map(|v|format!("{v:02x}")).collect::<String>());
+ let(name,content)=if encrypted{("Document.rosx","application/octet-stream")}else if kind==3{("Document.pdf","application/pdf")}else if kind==2{("Workbook.xlsx","application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")}else if kind==1{("Presentation.pptx","application/vnd.openxmlformats-officedocument.presentationml.presentation")}else{("Document.docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document")};
+ let mut out=format!("X-Unsent: 1\r\nMIME-Version: 1.0\r\nSubject: Document shared from Rust Office\r\nContent-Type: multipart/mixed; boundary=\"{boundary}\"\r\n\r\n--{boundary}\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 7bit\r\n\r\nPlease find the document attached.\r\n\r\n--{boundary}\r\nContent-Type: {content}; name=\"{name}\"\r\nContent-Disposition: attachment; filename=\"{name}\"\r\nContent-Transfer-Encoding: base64\r\n\r\n").into_bytes();
+ let encoded=STANDARD.encode(attachment);for line in encoded.as_bytes().chunks(76){out.extend_from_slice(line);out.extend_from_slice(b"\r\n");}out.extend_from_slice(format!("--{boundary}--\r\n").as_bytes());Ok(out)
+}
+#[cfg(test)]#[test]fn email_has_exact_attachment(){let b=b"test attachment bytes";let data=draft(b,false,0).unwrap();let s=String::from_utf8(data).unwrap();assert!(s.contains("X-Unsent: 1\r\n"));assert!(s.contains("filename=\"Document.docx\""));let payload=s.split("Content-Transfer-Encoding: base64\r\n\r\n").nth(1).unwrap().split("\r\n--").next().unwrap();assert_eq!(STANDARD.decode(payload.replace("\r\n","")).unwrap(),b);}

@@ -1,0 +1,451 @@
+SUM|1|255|w|Math|number1, [number2], ...|Adds numbers.
+SUMIF|2|3|wsw|Math|range, criteria, [sum_range]|Adds the numbers whose cells fit a condition.
+SUMIFS|3|255|wws*|Math|sum_range, range1, criteria1, ...|Adds the numbers that fit all conditions.
+SUMPRODUCT|1|255|w|Math|array1, [array2], ...|Multiplies matching values and adds the results.
+SUMSQ|1|255|w|Math|number1, [number2], ...|Adds the squares of numbers.
+SUMX2MY2|2|2|w|Math|array_x, array_y|Adds the differences of squares.
+SUMX2PY2|2|2|w|Math|array_x, array_y|Adds the sums of squares.
+SUMXMY2|2|2|w|Math|array_x, array_y|Adds the squares of differences.
+SUBTOTAL|2|255|sw|Math|function, range1, ...|Works on the rows that a filter shows. 9 adds, 1 averages, 2 counts.
+AGGREGATE|3|255|ssw|Math|function, options, range, ...|Like SUBTOTAL, and can leave out errors and hidden rows.
+PRODUCT|1|255|w|Math|number1, [number2], ...|Multiplies numbers.
+ABS|1|1|s|Math|number|The number without its sign.
+SIGN|1|1|s|Math|number|1, 0 or -1.
+SQRT|1|1|s|Math|number|The square root.
+SQRTPI|1|1|s|Math|number|The square root of a number times pi.
+POWER|2|2|s|Math|number, power|A number raised to a power.
+EXP|1|1|s|Math|number|e raised to a power.
+LN|1|1|s|Math|number|The natural logarithm.
+LOG|1|2|s|Math|number, [base]|The logarithm, usually to base 10.
+LOG10|1|1|s|Math|number|The logarithm to base 10.
+PI|0|0|s|Math||3.14159265358979
+ROUND|2|2|s|Math|number, digits|Rounds to so many decimal places.
+ROUNDUP|2|2|s|Math|number, digits|Rounds away from zero.
+ROUNDDOWN|2|2|s|Math|number, digits|Rounds towards zero.
+MROUND|2|2|s|Math|number, multiple|Rounds to the nearest multiple.
+INT|1|1|s|Math|number|Rounds down to a whole number.
+TRUNC|1|2|s|Math|number, [digits]|Cuts off decimal places.
+CEILING|2|2|s|Math|number, multiple|Rounds up to a multiple.
++CEILING.MATH|1|3|s|Math|number, [multiple], [mode]|Rounds up to a multiple.
++CEILING.PRECISE|1|2|s|Math|number, [multiple]|Rounds up to a multiple, whatever the sign.
+ISO.CEILING|1|2|s|Math|number, [multiple]|Rounds up to a multiple, whatever the sign.
+FLOOR|2|2|s|Math|number, multiple|Rounds down to a multiple.
++FLOOR.MATH|1|3|s|Math|number, [multiple], [mode]|Rounds down to a multiple.
++FLOOR.PRECISE|1|2|s|Math|number, [multiple]|Rounds down to a multiple, whatever the sign.
+EVEN|1|1|s|Math|number|Rounds away from zero to an even number.
+ODD|1|1|s|Math|number|Rounds away from zero to an odd number.
+MOD|2|2|s|Math|number, divisor|The rest of a division.
+QUOTIENT|2|2|s|Math|number, divisor|The whole part of a division.
+GCD|1|255|w|Math|number1, ...|The greatest common divisor.
+LCM|1|255|w|Math|number1, ...|The least common multiple.
+FACT|1|1|s|Math|number|The factorial.
+FACTDOUBLE|1|1|s|Math|number|The double factorial.
+COMBIN|2|2|s|Math|number, chosen|How many ways there are to choose.
++COMBINA|2|2|s|Math|number, chosen|How many ways there are to choose with repetition.
+MULTINOMIAL|1|255|w|Math|number1, ...|The multinomial of numbers.
+RAND|0|0|s|Math||A random number from 0 to 1.
+RANDBETWEEN|2|2|s|Math|lowest, highest|A random whole number.
++RANDARRAY|0|5|s|Math|[rows], [columns], [min], [max], [whole]|Many random numbers.
++SEQUENCE|1|4|s|Math|rows, [columns], [start], [step]|A row of numbers.
+ROMAN|1|2|s|Math|number, [form]|A number in Roman letters.
++ARABIC|1|1|s|Math|text|The number of a Roman numeral.
++BASE|2|3|s|Math|number, base, [length]|A number written in another base.
++DECIMAL|2|2|s|Math|text, base|A number from another base.
+DEGREES|1|1|s|Math|angle|Radians to degrees.
+RADIANS|1|1|s|Math|angle|Degrees to radians.
+SIN|1|1|s|Math|angle|The sine.
+COS|1|1|s|Math|angle|The cosine.
+TAN|1|1|s|Math|angle|The tangent.
++COT|1|1|s|Math|angle|The cotangent.
++SEC|1|1|s|Math|angle|The secant.
++CSC|1|1|s|Math|angle|The cosecant.
+ASIN|1|1|s|Math|number|The arcsine.
+ACOS|1|1|s|Math|number|The arccosine.
+ATAN|1|1|s|Math|number|The arctangent.
+ATAN2|2|2|s|Math|x, y|The angle of a point.
++ACOT|1|1|s|Math|number|The arccotangent.
+SINH|1|1|s|Math|number|The hyperbolic sine.
+COSH|1|1|s|Math|number|The hyperbolic cosine.
+TANH|1|1|s|Math|number|The hyperbolic tangent.
++COTH|1|1|s|Math|number|The hyperbolic cotangent.
++SECH|1|1|s|Math|number|The hyperbolic secant.
++CSCH|1|1|s|Math|number|The hyperbolic cosecant.
+ASINH|1|1|s|Math|number|The inverse hyperbolic sine.
+ACOSH|1|1|s|Math|number|The inverse hyperbolic cosine.
+ATANH|1|1|s|Math|number|The inverse hyperbolic tangent.
++ACOTH|1|1|s|Math|number|The inverse hyperbolic cotangent.
+MMULT|2|2|w|Math|array1, array2|Multiplies two matrices.
+MDETERM|1|1|w|Math|array|The determinant of a matrix.
+MINVERSE|1|1|w|Math|array|The inverse of a matrix.
++MUNIT|1|1|s|Math|size|A unit matrix.
+SERIESSUM|4|4|sssw|Math|x, n, m, coefficients|The sum of a power series.
+AVERAGE|1|255|w|Statistics|number1, [number2], ...|The mean of numbers.
+AVERAGEA|1|255|w|Statistics|value1, ...|The mean, text counting as 0.
+AVERAGEIF|2|3|wsw|Statistics|range, criteria, [average_range]|The mean of the numbers whose cells fit a condition.
+AVERAGEIFS|3|255|wws*|Statistics|average_range, range1, criteria1, ...|The mean of the numbers that fit all conditions.
+COUNT|1|255|w|Statistics|value1, ...|How many numbers there are.
+COUNTA|1|255|w|Statistics|value1, ...|How many cells are not empty.
+COUNTBLANK|1|1|w|Statistics|range|How many cells are empty.
+COUNTIF|2|2|ws|Statistics|range, criteria|How many cells fit a condition.
+COUNTIFS|2|255|ws*|Statistics|range1, criteria1, ...|How many rows fit all conditions.
+MAX|1|255|w|Statistics|number1, ...|The largest number.
+MIN|1|255|w|Statistics|number1, ...|The smallest number.
+MAXA|1|255|w|Statistics|value1, ...|The largest value.
+MINA|1|255|w|Statistics|value1, ...|The smallest value.
++MAXIFS|3|255|wws*|Statistics|max_range, range1, criteria1, ...|The largest number that fits all conditions.
++MINIFS|3|255|wws*|Statistics|min_range, range1, criteria1, ...|The smallest number that fits all conditions.
+MEDIAN|1|255|w|Statistics|number1, ...|The number in the middle.
+MODE|1|255|w|Statistics|number1, ...|The most frequent number.
++MODE.SNGL|1|255|w|Statistics|number1, ...|The most frequent number.
++MODE.MULT|1|255|w|Statistics|number1, ...|All most frequent numbers.
+LARGE|2|2|ws|Statistics|array, k|The k-th largest number.
+SMALL|2|2|ws|Statistics|array, k|The k-th smallest number.
+RANK|2|3|sws|Statistics|number, range, [order]|The place of a number in a list.
++RANK.EQ|2|3|sws|Statistics|number, range, [order]|The place of a number in a list.
++RANK.AVG|2|3|sws|Statistics|number, range, [order]|The place in a list, the mean for equals.
+PERCENTILE|2|2|ws|Statistics|array, k|The value below which a share of the numbers lies.
++PERCENTILE.INC|2|2|ws|Statistics|array, k|The value below which a share of the numbers lies.
++PERCENTILE.EXC|2|2|ws|Statistics|array, k|The same without the ends.
+QUARTILE|2|2|ws|Statistics|array, quarter|A quartile.
++QUARTILE.INC|2|2|ws|Statistics|array, quarter|A quartile.
++QUARTILE.EXC|2|2|ws|Statistics|array, quarter|A quartile without the ends.
+PERCENTRANK|2|3|wss|Statistics|array, x, [digits]|The share of numbers below x.
++PERCENTRANK.INC|2|3|wss|Statistics|array, x, [digits]|The share of numbers below x.
++PERCENTRANK.EXC|2|3|wss|Statistics|array, x, [digits]|The share of numbers below x, without the ends.
+STDEV|1|255|w|Statistics|number1, ...|The standard deviation of a sample.
++STDEV.S|1|255|w|Statistics|number1, ...|The standard deviation of a sample.
+STDEVP|1|255|w|Statistics|number1, ...|The standard deviation of everything.
++STDEV.P|1|255|w|Statistics|number1, ...|The standard deviation of everything.
+STDEVA|1|255|w|Statistics|value1, ...|The standard deviation of a sample, text counting as 0.
+STDEVPA|1|255|w|Statistics|value1, ...|The standard deviation of everything, text counting as 0.
+VAR|1|255|w|Statistics|number1, ...|The variance of a sample.
++VAR.S|1|255|w|Statistics|number1, ...|The variance of a sample.
+VARP|1|255|w|Statistics|number1, ...|The variance of everything.
++VAR.P|1|255|w|Statistics|number1, ...|The variance of everything.
+VARA|1|255|w|Statistics|value1, ...|The variance of a sample, text counting as 0.
+VARPA|1|255|w|Statistics|value1, ...|The variance of everything, text counting as 0.
+AVEDEV|1|255|w|Statistics|number1, ...|The mean distance from the mean.
+DEVSQ|1|255|w|Statistics|number1, ...|The sum of squared distances from the mean.
+GEOMEAN|1|255|w|Statistics|number1, ...|The geometric mean.
+HARMEAN|1|255|w|Statistics|number1, ...|The harmonic mean.
+TRIMMEAN|2|2|ws|Statistics|array, share|The mean without the ends.
+KURT|1|255|w|Statistics|number1, ...|The kurtosis.
+SKEW|1|255|w|Statistics|number1, ...|The skewness of a sample.
++SKEW.P|1|255|w|Statistics|number1, ...|The skewness of everything.
+CORREL|2|2|w|Statistics|array1, array2|How closely two lists go together.
+PEARSON|2|2|w|Statistics|array1, array2|How closely two lists go together.
+RSQ|2|2|w|Statistics|known_y, known_x|The square of the correlation.
+COVAR|2|2|w|Statistics|array1, array2|The covariance.
++COVARIANCE.P|2|2|w|Statistics|array1, array2|The covariance of everything.
++COVARIANCE.S|2|2|w|Statistics|array1, array2|The covariance of a sample.
+SLOPE|2|2|w|Statistics|known_y, known_x|The slope of the best line.
+INTERCEPT|2|2|w|Statistics|known_y, known_x|Where the best line meets the axis.
+STEYX|2|2|w|Statistics|known_y, known_x|The usual error of the best line.
+FORECAST|3|3|sww|Statistics|x, known_y, known_x|A value on the best line.
++FORECAST.LINEAR|3|3|sww|Statistics|x, known_y, known_x|A value on the best line.
+TREND|1|4|wwws|Statistics|known_y, [known_x], [new_x], [const]|Values on the best line.
+GROWTH|1|4|wwws|Statistics|known_y, [known_x], [new_x], [const]|Values on the best growth curve.
+LINEST|1|4|wwss|Statistics|known_y, [known_x], [const], [stats]|The numbers behind the best line.
+LOGEST|1|4|wwss|Statistics|known_y, [known_x], [const], [stats]|The numbers behind the best growth curve.
+FREQUENCY|2|2|w|Statistics|data, bins|How many numbers fall into each group.
+PERMUT|2|2|s|Statistics|number, chosen|How many arrangements there are.
++PERMUTATIONA|2|2|s|Statistics|number, chosen|How many arrangements there are with repetition.
+PROB|3|4|wwss|Statistics|x_range, prob_range, lower, [upper]|The probability of a range of values.
+STANDARDIZE|3|3|s|Statistics|x, mean, sd|A value measured in standard deviations.
+FISHER|1|1|s|Statistics|x|The Fisher transformation.
+FISHERINV|1|1|s|Statistics|y|The inverse Fisher transformation.
++GAMMA|1|1|s|Statistics|x|The gamma function.
+GAMMALN|1|1|s|Statistics|x|The logarithm of the gamma function.
++GAMMALN.PRECISE|1|1|s|Statistics|x|The logarithm of the gamma function.
++GAUSS|1|1|s|Statistics|z|The normal distribution less one half.
++PHI|1|1|s|Statistics|x|The density of the normal distribution.
+NORMDIST|4|4|s|Statistics|x, mean, sd, cumulative|The normal distribution.
++NORM.DIST|4|4|s|Statistics|x, mean, sd, cumulative|The normal distribution.
+NORMINV|3|3|s|Statistics|probability, mean, sd|The inverse normal distribution.
++NORM.INV|3|3|s|Statistics|probability, mean, sd|The inverse normal distribution.
+NORMSDIST|1|1|s|Statistics|z|The standard normal distribution.
++NORM.S.DIST|2|2|s|Statistics|z, cumulative|The standard normal distribution.
+NORMSINV|1|1|s|Statistics|probability|The inverse standard normal distribution.
++NORM.S.INV|1|1|s|Statistics|probability|The inverse standard normal distribution.
+LOGNORMDIST|3|3|s|Statistics|x, mean, sd|The lognormal distribution.
++LOGNORM.DIST|4|4|s|Statistics|x, mean, sd, cumulative|The lognormal distribution.
+LOGINV|3|3|s|Statistics|probability, mean, sd|The inverse lognormal distribution.
++LOGNORM.INV|3|3|s|Statistics|probability, mean, sd|The inverse lognormal distribution.
+BINOMDIST|4|4|s|Statistics|successes, trials, probability, cumulative|The binomial distribution.
++BINOM.DIST|4|4|s|Statistics|successes, trials, probability, cumulative|The binomial distribution.
++BINOM.DIST.RANGE|3|4|s|Statistics|trials, probability, from, [to]|The binomial distribution of a range.
+CRITBINOM|3|3|s|Statistics|trials, probability, alpha|The smallest number of successes that reaches alpha.
++BINOM.INV|3|3|s|Statistics|trials, probability, alpha|The smallest number of successes that reaches alpha.
+NEGBINOMDIST|3|3|s|Statistics|failures, successes, probability|The negative binomial distribution.
++NEGBINOM.DIST|4|4|s|Statistics|failures, successes, probability, cumulative|The negative binomial distribution.
+HYPGEOMDIST|4|4|s|Statistics|sample_successes, sample, population_successes, population|The hypergeometric distribution.
++HYPGEOM.DIST|5|5|s|Statistics|sample_successes, sample, population_successes, population, cumulative|The hypergeometric distribution.
+POISSON|3|3|s|Statistics|x, mean, cumulative|The Poisson distribution.
++POISSON.DIST|3|3|s|Statistics|x, mean, cumulative|The Poisson distribution.
+EXPONDIST|3|3|s|Statistics|x, lambda, cumulative|The exponential distribution.
++EXPON.DIST|3|3|s|Statistics|x, lambda, cumulative|The exponential distribution.
+GAMMADIST|4|4|s|Statistics|x, alpha, beta, cumulative|The gamma distribution.
++GAMMA.DIST|4|4|s|Statistics|x, alpha, beta, cumulative|The gamma distribution.
+GAMMAINV|3|3|s|Statistics|probability, alpha, beta|The inverse gamma distribution.
++GAMMA.INV|3|3|s|Statistics|probability, alpha, beta|The inverse gamma distribution.
+WEIBULL|4|4|s|Statistics|x, alpha, beta, cumulative|The Weibull distribution.
++WEIBULL.DIST|4|4|s|Statistics|x, alpha, beta, cumulative|The Weibull distribution.
+BETADIST|3|5|s|Statistics|x, alpha, beta, [a], [b]|The beta distribution.
++BETA.DIST|4|6|s|Statistics|x, alpha, beta, cumulative, [a], [b]|The beta distribution.
+BETAINV|3|5|s|Statistics|probability, alpha, beta, [a], [b]|The inverse beta distribution.
++BETA.INV|3|5|s|Statistics|probability, alpha, beta, [a], [b]|The inverse beta distribution.
+CHIDIST|2|2|s|Statistics|x, freedom|The right end of the chi-squared distribution.
++CHISQ.DIST|3|3|s|Statistics|x, freedom, cumulative|The chi-squared distribution.
++CHISQ.DIST.RT|2|2|s|Statistics|x, freedom|The right end of the chi-squared distribution.
+CHIINV|2|2|s|Statistics|probability, freedom|The inverse of CHIDIST.
++CHISQ.INV|2|2|s|Statistics|probability, freedom|The inverse chi-squared distribution.
++CHISQ.INV.RT|2|2|s|Statistics|probability, freedom|The inverse of CHISQ.DIST.RT.
+CHITEST|2|2|w|Statistics|actual, expected|The chi-squared test.
++CHISQ.TEST|2|2|w|Statistics|actual, expected|The chi-squared test.
+TDIST|3|3|s|Statistics|x, freedom, tails|The t distribution.
++T.DIST|3|3|s|Statistics|x, freedom, cumulative|The t distribution.
++T.DIST.2T|2|2|s|Statistics|x, freedom|Both ends of the t distribution.
++T.DIST.RT|2|2|s|Statistics|x, freedom|The right end of the t distribution.
+TINV|2|2|s|Statistics|probability, freedom|The inverse t distribution with both ends.
++T.INV|2|2|s|Statistics|probability, freedom|The inverse t distribution.
++T.INV.2T|2|2|s|Statistics|probability, freedom|The inverse t distribution with both ends.
+TTEST|4|4|wwss|Statistics|array1, array2, tails, type|The t test.
++T.TEST|4|4|wwss|Statistics|array1, array2, tails, type|The t test.
+FDIST|3|3|s|Statistics|x, freedom1, freedom2|The right end of the F distribution.
++F.DIST|4|4|s|Statistics|x, freedom1, freedom2, cumulative|The F distribution.
++F.DIST.RT|3|3|s|Statistics|x, freedom1, freedom2|The right end of the F distribution.
+FINV|3|3|s|Statistics|probability, freedom1, freedom2|The inverse of FDIST.
++F.INV|3|3|s|Statistics|probability, freedom1, freedom2|The inverse F distribution.
++F.INV.RT|3|3|s|Statistics|probability, freedom1, freedom2|The inverse of F.DIST.RT.
+FTEST|2|2|w|Statistics|array1, array2|The F test.
++F.TEST|2|2|w|Statistics|array1, array2|The F test.
+ZTEST|2|3|wss|Statistics|array, x, [sigma]|The z test.
++Z.TEST|2|3|wss|Statistics|array, x, [sigma]|The z test.
+CONFIDENCE|3|3|s|Statistics|alpha, sd, size|The margin around a mean.
++CONFIDENCE.NORM|3|3|s|Statistics|alpha, sd, size|The margin around a mean.
++CONFIDENCE.T|3|3|s|Statistics|alpha, sd, size|The margin around a mean of a small sample.
+IF|2|3|l|Logic|condition, when_true, [when_false]|One of two results, depending on a condition.
++IFS|2|254|l|Logic|condition1, result1, ...|The result of the first true condition.
+IFERROR|2|2|l|Logic|value, when_error|Another result in place of an error.
++IFNA|2|2|l|Logic|value, when_missing|Another result in place of #N/A.
++SWITCH|3|254|l|Logic|value, case1, result1, ..., [otherwise]|The result that belongs to a value.
+CHOOSE|2|254|l|Lookup|number, value1, ...|One of several values, by number.
+AND|1|255|w|Logic|condition1, ...|TRUE when all conditions are true.
+OR|1|255|w|Logic|condition1, ...|TRUE when one condition is true.
++XOR|1|255|w|Logic|condition1, ...|TRUE when an odd number of conditions is true.
+NOT|1|1|s|Logic|condition|The opposite.
+TRUE|0|0|s|Logic||The value TRUE.
+FALSE|0|0|s|Logic||The value FALSE.
++LET|3|253|l|Logic|name1, value1, ..., result|Gives names to parts of a formula.
++LAMBDA|1|254|l|Logic|[parameter1], ..., result|A function of your own.
++MAP|2|254|l|Logic|array1, ..., lambda|Uses a function on every value.
++REDUCE|3|3|l|Logic|start, array, lambda|Puts all values together one by one.
++SCAN|3|3|l|Logic|start, array, lambda|Like REDUCE, with every step.
++BYROW|2|2|l|Logic|array, lambda|Uses a function on every row.
++BYCOL|2|2|l|Logic|array, lambda|Uses a function on every column.
++MAKEARRAY|3|3|l|Logic|rows, columns, lambda|Makes a table with a function.
+VLOOKUP|3|4|swss|Lookup|value, table, column, [approximate]|Finds a value in the first column and gives another from its row.
+HLOOKUP|3|4|swss|Lookup|value, table, row, [approximate]|Finds a value in the first row and gives another from its column.
++XLOOKUP|3|6|swwwss|Lookup|value, look_in, results, [if_missing], [match], [direction]|Finds a value and gives the one beside it.
+LOOKUP|2|3|sww|Lookup|value, look_in, [results]|Finds a value in a sorted list.
+MATCH|2|3|sws|Lookup|value, look_in, [type]|The place of a value in a list. 0 looks for exactly this value.
++XMATCH|2|4|swss|Lookup|value, look_in, [match], [direction]|The place of a value in a list.
+INDEX|2|4|wsss|Lookup|array, row, [column], [area]|The value at a place in a range.
+OFFSET|3|5|wssss|Lookup|reference, rows, columns, [height], [width]|A range some way from another.
+INDIRECT|1|2|s|Lookup|text, [a1]|The cell whose address is given as text.
+ADDRESS|2|5|s|Lookup|row, column, [fixed], [a1], [sheet]|The address of a cell as text.
+ROW|0|1|w|Lookup|[reference]|The row number.
+COLUMN|0|1|w|Lookup|[reference]|The column number.
+ROWS|1|1|w|Lookup|array|How many rows there are.
+COLUMNS|1|1|w|Lookup|array|How many columns there are.
+AREAS|1|1|w|Lookup|reference|How many separate ranges there are.
+TRANSPOSE|1|1|w|Lookup|array|Turns rows into columns.
++UNIQUE|1|3|wss|Lookup|array, [by_column], [only_once]|Every value once.
+*SORT|1|4|wwws|Lookup|array, [column], [order], [by_column]|The values in order.
++SORTBY|2|255|wws*|Lookup|array, by_array1, [order1], ...|The values in the order of others.
+*FILTER|2|3|w|Lookup|array, include, [if_empty]|The rows that fit a condition.
++TAKE|2|3|wss|Lookup|array, rows, [columns]|The first or last rows.
++DROP|2|3|wss|Lookup|array, rows, [columns]|Everything but the first or last rows.
++CHOOSEROWS|2|255|w|Lookup|array, row1, ...|Some rows of a table.
++CHOOSECOLS|2|255|w|Lookup|array, column1, ...|Some columns of a table.
++EXPAND|2|4|wsss|Lookup|array, rows, [columns], [fill]|Makes a table larger.
++HSTACK|1|255|w|Lookup|array1, ...|Puts tables beside each other.
++VSTACK|1|255|w|Lookup|array1, ...|Puts tables below each other.
++TOCOL|1|3|wss|Lookup|array, [ignore], [by_column]|Everything in one column.
++TOROW|1|3|wss|Lookup|array, [ignore], [by_column]|Everything in one row.
++WRAPROWS|2|3|wss|Lookup|array, count, [fill]|A list as rows of a table.
++WRAPCOLS|2|3|wss|Lookup|array, count, [fill]|A list as columns of a table.
++FORMULATEXT|1|1|w|Lookup|reference|The formula of a cell as text.
+HYPERLINK|1|2|s|Lookup|address, [text]|A link.
++SINGLE|1|1|w|Lookup|value|One value of a range.
++ANCHORARRAY|1|1|w|Lookup|cell|All results of a cell.
+TEXT|2|2|s|Text|value, format|A number as text in a format.
+CONCATENATE|1|255|s|Text|text1, ...|Joins texts.
++CONCAT|1|255|w|Text|text1, ...|Joins texts and ranges.
++TEXTJOIN|3|255|ssw|Text|between, skip_empty, text1, ...|Joins texts with something between them.
+LEFT|1|2|s|Text|text, [count]|The first letters.
+RIGHT|1|2|s|Text|text, [count]|The last letters.
+MID|3|3|s|Text|text, start, count|Letters from the middle.
+LEN|1|1|s|Text|text|How many letters there are.
+LEFTB|1|2|s|Text|text, [count]|The first letters.
+RIGHTB|1|2|s|Text|text, [count]|The last letters.
+MIDB|3|3|s|Text|text, start, count|Letters from the middle.
+LENB|1|1|s|Text|text|How many letters there are.
+FIND|2|3|s|Text|find, within, [start]|Where a text begins; capital letters matter.
+SEARCH|2|3|s|Text|find, within, [start]|Where a text begins; ? and * stand for any letters.
+FINDB|2|3|s|Text|find, within, [start]|Where a text begins.
+SEARCHB|2|3|s|Text|find, within, [start]|Where a text begins.
+SUBSTITUTE|3|4|s|Text|text, old, new, [which]|Puts one text in place of another.
+REPLACE|4|4|s|Text|text, start, count, new|Puts a text in place of some letters.
+REPLACEB|4|4|s|Text|text, start, count, new|Puts a text in place of some letters.
+UPPER|1|1|s|Text|text|Capital letters.
+LOWER|1|1|s|Text|text|Small letters.
+PROPER|1|1|s|Text|text|Each word with a capital letter.
+TRIM|1|1|s|Text|text|Without unneeded spaces.
+CLEAN|1|1|s|Text|text|Without characters that cannot be printed.
+REPT|2|2|s|Text|text, count|Repeats a text.
+EXACT|2|2|s|Text|text1, text2|Whether two texts are the same, capital letters included.
+VALUE|1|1|s|Text|text|The number that a text stands for.
++NUMBERVALUE|1|3|s|Text|text, [decimal], [group]|The number of a text with other separators.
++VALUETOTEXT|1|2|s|Text|value, [format]|A value as text.
++ARRAYTOTEXT|1|2|ws|Text|array, [format]|A table as text.
+FIXED|1|3|s|Text|number, [decimals], [no_commas]|A number as text with fixed decimal places.
+DOLLAR|1|2|s|Text|number, [decimals]|A number as money.
+CHAR|1|1|s|Text|number|The letter with a number.
+CODE|1|1|s|Text|text|The number of the first letter.
++UNICHAR|1|1|s|Text|number|The Unicode letter with a number.
++UNICODE|1|1|s|Text|text|The Unicode number of the first letter.
+T|1|1|s|Text|value|The text, or nothing for a number.
++TEXTBEFORE|2|6|s|Text|text, mark, [which], [match], [to_end], [if_missing]|The text before a mark.
++TEXTAFTER|2|6|s|Text|text, mark, [which], [match], [to_end], [if_missing]|The text after a mark.
++TEXTSPLIT|2|6|swwsss|Text|text, column_mark, [row_mark], [skip_empty], [match], [fill]|Splits a text into cells.
++ENCODEURL|1|1|s|Text|text|A text for use in a web address.
+TODAY|0|0|s|Date||The date of today.
+NOW|0|0|s|Date||Date and time now.
+DATE|3|3|s|Date|year, month, day|A date.
+TIME|3|3|s|Date|hour, minute, second|A time.
+YEAR|1|1|s|Date|date|The year.
+MONTH|1|1|s|Date|date|The month, 1 to 12.
+DAY|1|1|s|Date|date|The day of the month.
+HOUR|1|1|s|Date|time|The hour.
+MINUTE|1|1|s|Date|time|The minute.
+SECOND|1|1|s|Date|time|The second.
+WEEKDAY|1|2|s|Date|date, [type]|The day of the week, 1 for Sunday. Type 2 begins with Monday.
+WEEKNUM|1|2|s|Date|date, [type]|The number of the week.
++ISOWEEKNUM|1|1|s|Date|date|The number of the week in most of Europe.
+DATEVALUE|1|1|s|Date|text|The date that a text stands for.
+TIMEVALUE|1|1|s|Date|text|The time that a text stands for.
+EDATE|2|2|s|Date|date, months|A date some months later.
+EOMONTH|2|2|s|Date|date, months|The last day of a month.
++DAYS|2|2|s|Date|end, start|The days between two dates.
+DAYS360|2|3|s|Date|start, end, [european]|The days between two dates in years of 360 days.
+DATEDIF|3|3|s|Date|start, end, unit|Whole years "y", months "m" or days "d" between two dates.
+YEARFRAC|2|3|s|Date|start, end, [basis]|The years between two dates.
+NETWORKDAYS|2|3|ssw|Date|start, end, [holidays]|The working days between two dates.
+NETWORKDAYS.INTL|2|4|sssw|Date|start, end, [weekend], [holidays]|The working days with other weekends.
+WORKDAY|2|3|ssw|Date|start, days, [holidays]|A date some working days later.
+WORKDAY.INTL|2|4|sssw|Date|start, days, [weekend], [holidays]|A date some working days later, with other weekends.
+PMT|3|5|s|Money|rate, periods, amount, [future], [type]|The payment of a loan.
+IPMT|4|6|s|Money|rate, period, periods, amount, [future], [type]|The interest within a payment.
+PPMT|4|6|s|Money|rate, period, periods, amount, [future], [type]|The repayment within a payment.
+CUMIPMT|6|6|s|Money|rate, periods, amount, start, end, type|The interest of several payments.
+CUMPRINC|6|6|s|Money|rate, periods, amount, start, end, type|The repayment of several payments.
+PV|3|5|s|Money|rate, periods, payment, [future], [type]|What future payments are worth today.
+FV|3|5|s|Money|rate, periods, payment, [present], [type]|What payments are worth in the end.
+NPER|3|5|s|Money|rate, payment, amount, [future], [type]|How many payments are needed.
+RATE|3|6|s|Money|periods, payment, amount, [future], [type], [guess]|The interest rate of a loan.
+NPV|2|254|sw|Money|rate, value1, ...|What a series of payments is worth today.
+IRR|1|2|ws|Money|values, [guess]|The rate of return of a series of payments.
+MIRR|3|3|wss|Money|values, finance_rate, reinvest_rate|The rate of return with reinvestment.
+XNPV|3|3|sww|Money|rate, values, dates|What payments on certain dates are worth today.
+XIRR|2|3|wws|Money|values, dates, [guess]|The rate of return of payments on certain dates.
+SLN|3|3|s|Money|cost, salvage, life|Even depreciation.
+SYD|4|4|s|Money|cost, salvage, life, period|Depreciation by the sum of the years.
+DB|4|5|s|Money|cost, salvage, life, period, [months]|Declining depreciation.
+DDB|4|5|s|Money|cost, salvage, life, period, [factor]|Double declining depreciation.
+VDB|5|7|s|Money|cost, salvage, life, start, end, [factor], [no_switch]|Declining depreciation of a span.
+EFFECT|2|2|s|Money|nominal_rate, periods|The effective yearly rate.
+NOMINAL|2|2|s|Money|effective_rate, periods|The nominal yearly rate.
+FVSCHEDULE|2|2|sw|Money|principal, rates|What money becomes with changing rates.
+ISPMT|4|4|s|Money|rate, period, periods, amount|The interest with even repayment.
++PDURATION|3|3|s|Money|rate, present, future|How long money needs to grow.
++RRI|3|3|s|Money|periods, present, future|The rate at which money grows.
+DISC|4|5|s|Money|settlement, maturity, price, redemption, [basis]|The discount rate of a security.
+INTRATE|4|5|s|Money|settlement, maturity, investment, redemption, [basis]|The interest rate of a security.
+RECEIVED|4|5|s|Money|settlement, maturity, investment, discount, [basis]|What a security pays in the end.
+PRICEDISC|4|5|s|Money|settlement, maturity, discount, redemption, [basis]|The price of a discounted security.
+DOLLARDE|2|2|s|Money|price, fraction|A price in fractions as a decimal number.
+DOLLARFR|2|2|s|Money|price, fraction|A decimal price in fractions.
+TBILLPRICE|3|3|s|Money|settlement, maturity, discount|The price of a treasury bill.
+TBILLYIELD|3|3|s|Money|settlement, maturity, price|The yield of a treasury bill.
+TBILLEQ|3|3|s|Money|settlement, maturity, discount|The bond yield of a treasury bill.
+ISBLANK|1|1|s|Information|value|Whether a cell is empty.
+ISNUMBER|1|1|s|Information|value|Whether it is a number.
+ISTEXT|1|1|s|Information|value|Whether it is text.
+ISNONTEXT|1|1|s|Information|value|Whether it is not text.
+ISLOGICAL|1|1|s|Information|value|Whether it is TRUE or FALSE.
+ISERROR|1|1|s|Information|value|Whether it is an error.
+ISERR|1|1|s|Information|value|Whether it is an error other than #N/A.
+ISNA|1|1|s|Information|value|Whether it is #N/A.
+ISEVEN|1|1|s|Information|number|Whether it is even.
+ISODD|1|1|s|Information|number|Whether it is odd.
+ISREF|1|1|w|Information|value|Whether it is a reference.
++ISFORMULA|1|1|w|Information|reference|Whether a cell has a formula.
+N|1|1|s|Information|value|A value as a number.
+NA|0|0|s|Information||The error #N/A.
+TYPE|1|1|w|Information|value|The kind of a value as a number.
+ERROR.TYPE|1|1|s|Information|error|The kind of an error as a number.
++SHEET|0|1|w|Information|[reference]|The number of a sheet.
++SHEETS|0|1|w|Information|[reference]|How many sheets there are.
+CELL|1|2|sw|Information|what, [reference]|Something about a cell, for example "row" or "address".
+INFO|1|1|s|Information|what|Something about this program.
+BIN2DEC|1|1|s|Engineering|number|Binary to decimal.
+BIN2HEX|1|2|s|Engineering|number, [length]|Binary to hexadecimal.
+BIN2OCT|1|2|s|Engineering|number, [length]|Binary to octal.
+DEC2BIN|1|2|s|Engineering|number, [length]|Decimal to binary.
+DEC2HEX|1|2|s|Engineering|number, [length]|Decimal to hexadecimal.
+DEC2OCT|1|2|s|Engineering|number, [length]|Decimal to octal.
+HEX2BIN|1|2|s|Engineering|number, [length]|Hexadecimal to binary.
+HEX2DEC|1|1|s|Engineering|number|Hexadecimal to decimal.
+HEX2OCT|1|2|s|Engineering|number, [length]|Hexadecimal to octal.
+OCT2BIN|1|2|s|Engineering|number, [length]|Octal to binary.
+OCT2DEC|1|1|s|Engineering|number|Octal to decimal.
+OCT2HEX|1|2|s|Engineering|number, [length]|Octal to hexadecimal.
++BITAND|2|2|s|Engineering|number1, number2|The bits set in both numbers.
++BITOR|2|2|s|Engineering|number1, number2|The bits set in one of the numbers.
++BITXOR|2|2|s|Engineering|number1, number2|The bits set in only one number.
++BITLSHIFT|2|2|s|Engineering|number, count|Moves bits to the left.
++BITRSHIFT|2|2|s|Engineering|number, count|Moves bits to the right.
+CONVERT|3|3|s|Engineering|number, from, to|Changes a measure, for example "km" to "mi".
+DELTA|1|2|s|Engineering|number1, [number2]|1 when two numbers are equal.
+GESTEP|1|2|s|Engineering|number, [step]|1 when a number reaches a step.
+ERF|1|2|s|Engineering|lower, [upper]|The error function.
++ERF.PRECISE|1|1|s|Engineering|x|The error function.
+ERFC|1|1|s|Engineering|x|The rest of the error function.
++ERFC.PRECISE|1|1|s|Engineering|x|The rest of the error function.
+COMPLEX|2|3|s|Engineering|real, imaginary, [suffix]|A complex number.
+IMREAL|1|1|s|Engineering|complex|The real part.
+IMAGINARY|1|1|s|Engineering|complex|The imaginary part.
+IMABS|1|1|s|Engineering|complex|The size of a complex number.
+IMARGUMENT|1|1|s|Engineering|complex|The angle of a complex number.
+IMCONJUGATE|1|1|s|Engineering|complex|The conjugate.
+IMSUM|1|255|w|Engineering|complex1, ...|Adds complex numbers.
+IMSUB|2|2|s|Engineering|complex1, complex2|Subtracts complex numbers.
+IMPRODUCT|1|255|w|Engineering|complex1, ...|Multiplies complex numbers.
+IMDIV|2|2|s|Engineering|complex1, complex2|Divides complex numbers.
+IMPOWER|2|2|s|Engineering|complex, power|Raises a complex number to a power.
+IMSQRT|1|1|s|Engineering|complex|The square root.
+IMEXP|1|1|s|Engineering|complex|The exponential.
+IMLN|1|1|s|Engineering|complex|The natural logarithm.
+DSUM|3|3|w|Database|database, field, criteria|Adds the matching entries of a list.
+DAVERAGE|3|3|w|Database|database, field, criteria|The mean of the matching entries.
+DCOUNT|3|3|w|Database|database, field, criteria|How many matching numbers there are.
+DCOUNTA|3|3|w|Database|database, field, criteria|How many matching entries there are.
+DGET|3|3|w|Database|database, field, criteria|The one matching entry.
+DMAX|3|3|w|Database|database, field, criteria|The largest matching number.
+DMIN|3|3|w|Database|database, field, criteria|The smallest matching number.
+DPRODUCT|3|3|w|Database|database, field, criteria|Multiplies the matching numbers.
+DSTDEV|3|3|w|Database|database, field, criteria|The standard deviation of a matching sample.
+DSTDEVP|3|3|w|Database|database, field, criteria|The standard deviation of all matching numbers.
+DVAR|3|3|w|Database|database, field, criteria|The variance of a matching sample.
+DVARP|3|3|w|Database|database, field, criteria|The variance of all matching numbers.
