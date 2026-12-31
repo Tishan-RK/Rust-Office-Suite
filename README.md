@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/ologo.webp" alt="Rust Office Suite logo" width="112" />
+  <img src="assets/ologo.png" alt="Rust Office Suite logo" width="112" />
   <h1>Rust Office Suite</h1>
   <p><strong>One workspace. Four powerful applications. Built with Rust.</strong></p>
   <p>
@@ -24,13 +24,13 @@ Rust Office Suite is a native Windows productivity suite with document editing, 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/dlogo.webp" alt="Documents logo" width="52" />
+      <img src="assets/dlogo.png" alt="Documents logo" width="52" />
       <h3>Documents</h3>
       <p>Write and format rich documents with a paginated editing workspace.</p>
       <ul><li>DOCX editing and source-preserving workflows</li><li>Styles, paragraphs, lists, rulers and page layouts</li><li>Tables, charts, shapes, images and text boxes</li><li>Headers, footers, references and tracked changes</li></ul>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/plogo.webp" alt="Presentations logo" width="52" />
+      <img src="assets/plogo.png" alt="Presentations logo" width="52" />
       <h3>Presentations</h3>
       <p>Create slide decks and present them from the same workspace.</p>
       <ul><li>PPTX editing, layouts, themes and slide templates</li><li>Editable shapes, images, text and charts</li><li>Transitions, animations and presenter view</li><li>Embedded audio and video playback controls</li></ul>
@@ -38,13 +38,13 @@ Rust Office Suite is a native Windows productivity suite with document editing, 
   </tr>
   <tr>
     <td valign="top">
-      <img src="assets/slogo.webp" alt="Spreadsheets logo" width="52" />
+      <img src="assets/slogo.png" alt="Spreadsheets logo" width="52" />
       <h3>Spreadsheets</h3>
       <p>Work with tabular data, calculations and visual analysis.</p>
       <ul><li>XLSX workbooks and CSV/TSV support</li><li>451 documented spreadsheet functions and formula tools</li><li>Tables, conditional formatting, sorting and filters</li><li>Charts, summaries and editable pivot tables</li></ul>
     </td>
     <td valign="top">
-      <img src="assets/pelogo.webp" alt="PDF logo" width="52" />
+      <img src="assets/pelogo.png" alt="PDF logo" width="52" />
       <h3>PDF</h3>
       <p>Read, edit, annotate and organise PDF documents.</p>
       <ul><li>Text editing, images, drawing and annotations</li><li>Page extraction, rotation, merging and cropping</li><li>Forms, password controls and redaction tools</li><li>Drawn, typed, imported and certificate-based signing</li></ul>
