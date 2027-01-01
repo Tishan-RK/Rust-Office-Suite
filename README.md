@@ -6,9 +6,10 @@
     <img alt="Version 0.34.0" src="https://img.shields.io/badge/version-v0.34.0-2563eb?style=flat-square" />
     <img alt="Rust" src="https://img.shields.io/badge/built%20with-Rust-111827?style=flat-square&logo=rust" />
     <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-0078d4?style=flat-square&logo=windows" />
+    <img alt="Free for personal use" src="https://img.shields.io/badge/license-personal%20use-16a34a?style=flat-square" />
     <img alt="Development status" src="https://img.shields.io/badge/status-in%20development-orange?style=flat-square" />
   </p>
-  <p><a href="#applications">Applications</a> · <a href="#screenshots">Screenshots</a> · <a href="#getting-started">Getting started</a> · <a href="#compatibility--limitations">Compatibility</a></p>
+  <p><a href="https://github.com/Tishan-RK/Rust-Office-Suite/releases">Download for Windows</a> · <a href="#applications">Applications</a> · <a href="#screenshots">Screenshots</a> · <a href="#getting-started">Getting started</a> · <a href="#compatibility--limitations">Compatibility</a></p>
 </div>
 
 Rust Office Suite is a native Windows productivity suite with document editing, presentations, spreadsheets and PDF tools in a single tabbed workspace. Its goal is a cohesive, practical desktop experience with local file editing, familiar controls, light and dark appearance, and support for widely used office formats.
@@ -75,7 +76,17 @@ Rust Office Suite is a native Windows productivity suite with document editing, 
 
 ## Getting started
 
-### Build from source
+### Download for Windows (no build tools required)
+
+Visit the [Releases page](https://github.com/Tishan-RK/Rust-Office-Suite/releases) for the v0.34.0 early-testing pre-release and download the available packages.
+
+- **Installer:** `RustOfficeSuite-Setup-v0.34.0.exe` — a per-user Windows installation, designed not to require administrator rights.
+- **Portable ZIP:** `RustOfficeSuite-Portable-v0.34.0.zip` — extract the archive and run `Portable\RustOfficeSuite.exe`; includes the bundled templates and licence notices.
+- **SHA256SUMS.txt:** verifies the downloaded files against the published SHA-256 checksums.
+
+The executables are unsigned and may trigger Windows security warnings. A full installation test and external Office compatibility testing remain incomplete. This is an early-testing release, not a production-certified replacement.
+
+### Build from source (developers)
 
 Requirements: Windows, a current Rust MSVC toolchain supporting Rust edition 2024, and the Visual Studio C++ build tools.
 
@@ -92,10 +103,6 @@ Run the project tests with:
 ```powershell
 cargo test --locked
 ```
-
-### Installer and portable build
-
-When published, release packages will be available on the [Releases page](https://github.com/Tishan-RK/Rust-Office-Suite/releases). The v0.34.0 distribution is designed for per-user installation using `RustOfficeSuite-Setup-v0.34.0.exe`, or direct launching from `Portable\RustOfficeSuite.exe`. The repository itself contains source code and required assets, not installer binaries.
 
 ## Compatibility & limitations
 
@@ -126,7 +133,7 @@ Found a bug or have a suggestion? Open an [issue](https://github.com/Tishan-RK/R
 
 ## Licensing
 
-No application-level open-source licence has been assigned at this time. The bundled Inter font retains its accompanying [SIL Open Font License](assets/Inter-OFL.txt); third-party dependencies retain their respective licences.
+**Free for personal, non-commercial use.** Rust Office Suite is source-available under its [Personal Use License](LICENSE), not an open-source licence. Commercial use, redistribution and other rights remain reserved unless expressly permitted. Third-party dependencies and assets retain their own licences; the bundled Inter font retains its [SIL Open Font License](assets/Inter-OFL.txt).
 
 ---
 
