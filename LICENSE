@@ -1,0 +1,12 @@
+Rust Office Suite — Personal Use License
+Copyright (c) 2026–2027 Tishan RK. All rights reserved except as expressly stated below.
+
+Permission is granted, without charge, to individuals to download, install, run, inspect, and build Rust Office Suite for their own personal, non-commercial use and evaluation. You may make private modifications for your own personal, non-commercial use.
+
+Commercial or organisational use, resale, sublicensing, redistribution of the application or modified versions, incorporation into another product, and provision as a service require prior written permission from the copyright holder. No rights to the Rust Office Suite name or logos are granted except for identifying the software. All rights not expressly granted are reserved. Nothing in this license limits rights granted under GitHub's Terms of Service or applicable law.
+
+This license applies only to the original Rust Office Suite work. Third-party components, dependencies, fonts and other materials remain subject to their respective licenses; this license does not restrict rights granted by those licenses.
+
+The software is provided as is, without warranty to the extent permitted by applicable law. It is under active development; users should retain backups of important files. Nothing in this license excludes or restricts rights or remedies that cannot lawfully be excluded or restricted.
+
+For commercial licensing enquiries, contact the project owner through the GitHub repository: https://github.com/Tishan-RK/Rust-Office-Suite
